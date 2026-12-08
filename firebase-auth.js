@@ -3,11 +3,14 @@ import { getAuth, createUserWithEmailAndPassword, signInWithEmailAndPassword } f
 import { getFirestore, doc, setDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/12.0.0/firebase-firestore.js";
 
 // REPLACE this whole block with the one from your Firebase console
-const firebaseConfig = {
-  apiKey: "PASTE_HERE",
-  authDomain: "PASTE_HERE",
-  projectId: "PASTE_HERE",
-  appId: "PASTE_HERE"
+const firebaseConfig = { 
+  apiKey : "AIzaSyCfPa4WeuAQ70tyrbryNuSgP770K9Ps3mk" , 
+  authDomain : "kk-website-data.firebaseapp.com" , 
+  projectId : "kk-website-data" , 
+  storageBucket : "kk-website-data.firebasestorage.app" , 
+  messagingSenderId : "960174699863" , 
+  appId : "1:960174699863:web:7a17eed50a08ceaabdba12" , 
+  measurementId : "G-LLWQQ5CYPE" 
 };
 
 const app = initializeApp(firebaseConfig);
